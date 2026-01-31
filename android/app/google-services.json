@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "586247982195",
+    "project_id": "flutter-test-task-e3ab1",
+    "storage_bucket": "flutter-test-task-e3ab1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:586247982195:android:6591b0fdead1694f9c6e06",
+        "android_client_info": {
+          "package_name": "com.dauken.flutter_test_task"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAcSQBEGkCkAL6ybGXeKxElV42UuW7oAq0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
