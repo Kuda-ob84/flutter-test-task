@@ -24,10 +24,10 @@ class DefaultFirebaseOptions {
 
   static const FirebaseOptions ios = FirebaseOptions(
     apiKey: '',
-    appId: 'com.dauken.flutter_test_task',
+    appId: 'com.dauken.flutter-test-task',
     messagingSenderId: '',
-    projectId: 'com.dauken.flutter_test_task',
+    projectId: 'com.dauken.flutter-test-task',
     storageBucket: '',
-    iosBundleId: 'com.dauken.flutter_test_task',
+    iosBundleId: 'com.dauken.flutter-test-task',
   );
 }
